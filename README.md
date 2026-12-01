@@ -1,17 +1,19 @@
-# 我是YouthfulCase.
+# YouthfulCase from China.
 
-只会游戏开发.<br>
-对程序,建模,动画,编曲大概了解一点.<br>
+Game developing only.Like gameplay or game engines.<br>
+Have slight knowledge to programs, modeling, animation and sounds.<br>
+Im making efforts to seperate my life away from hired workings.<br>
 
-我基本都写一些:<br>
+I write following languages most:<br>
 - c
 - cpp
 - slang
 - glsl
 - lua
 
-> "我的神秘小电脑."<br>
-![desktop](./desktop.png)<br>
+I hate following languages so mad:<br>
+- java
+- kotlin
 
 ## Links.
 - #### codeberg: [https://codeberg.org/YouthfulCase?tab=overview](https://codeberg.org/YouthfulCase?tab=overview)<br>
@@ -21,5 +23,5 @@
 - #### malody: [https://malody.mugzone.net/player/1631059](https://malody.mugzone.net/player/1631059)<br>
 - #### roblox: [https://www.roblox.com/users/168044826/profile](https://www.roblox.com/users/168044826/profile)<br>
 
-> "我不是4k痴.."<br>
+> "I dont play 4k.."<br>
 <a href="https://osu.ppy.sh/users/18756019"><img src="https://osu-sig.s23.moe/card?user=YouthfulCase&mode=mania&lang=en&animation=true%22" width="550" /></a>
