@@ -24,4 +24,4 @@ I hate following languages so mad:<br>
 - #### roblox: [https://www.roblox.com/users/168044826/profile](https://www.roblox.com/users/168044826/profile)<br>
 
 > "I dont play 4k.."<br>
-<a href="https://osu.ppy.sh/users/18756019"><img src="https://osu-sig.s23.moe/card?user=YouthfulCase&mode=mania&lang=en&animation=true%22" width="550" /></a>
+<a href="https://osu.ppy.sh/users/38169862"><img src="https://osu-sig.s23.moe/card?user=YouthfulCase&mode=mania&lang=en&animation=true%22" width="550" /></a>
